@@ -1,0 +1,46 @@
+# Dependencias
+node_modules/
+
+# Archivos de distribución/build
+dist/
+build/
+
+# Archivos de logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Cache de webpack
+.cache/
+.webpack/
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Variables de entorno
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Cobertura de pruebas
+coverage/
+*.lcov
+.nyc_output/
+
+# Archivos temporales
+*.tmp
+*.temp
+.temp/
+tmp/
